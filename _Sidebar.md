@@ -5,6 +5,8 @@
 * [[1.1 - O Primeiro Dia (Checklist)]]
 * [[1.2 - Configuração da Estação (Formatação)]]
 * [[1.3 - Ativação (Windows/Office)]]
+* [[1.4 - Instalação de Ferramentas Essenciais]]
+* [[1.5 - Credenciais e Acessos (ANOTE!)]]
 
 ---
 ## 💻 Módulo 2: Máquinas Virtuais
