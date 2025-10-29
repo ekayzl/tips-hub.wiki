@@ -8,7 +8,7 @@ Clique nos links abaixo ou use o menu lateral para iniciar sua jornada:
 ### 🚀 Módulo 1: O Batismo de Fogo (Onboarding)
 > O que instalar, quais acessos ter e como deixar sua estação de trabalho pronta no primeiro dia.
 * [[1.1 - O Primeiro Dia (Checklist)]]
-* [[1.2 - Configuração da Estação (Formatação e Usuários)]]  <-- NOME COMPLETO DA PÁGINA
+* [[1.2 - Configuração da Estação (Formatação)]]
 * [[1.3 - Ativação (Windows/Office)]]
 * [[1.4 - Instalação de Ferramentas Essenciais]]
 * [[1.5 - Credenciais e Acessos (ANOTE!)]]
