@@ -11,7 +11,7 @@
 ---
 ## 💻 Módulo 2: Máquinas Virtuais
 * [[2.1 - O que é VM? (Conceito Simples)]]
-* [[2.2 - Criando VM do Zero (Passo a Passo)]]
+* [[2.2 - VM por Matriz (Setup Rápido)]]
 * [[2.3 - Criando VM por Base/Template]]
 * [[2.4 - Acessando a VM (X2Go vs RDP/SSH)]]
 
