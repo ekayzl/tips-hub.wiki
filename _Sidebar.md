@@ -3,7 +3,7 @@
 ---
 ## 🚀 Módulo 1: Onboarding
 * [[1.1 - O Primeiro Dia (Checklist)]]
-* [[1.2 - Configuração da Estação (Formatação e Usuários)]]
+* [[1.2 - Configuração da Estação (Formatação)]]
 * [[1.3 - Ativação (Windows/Office)]]
 
 ---
