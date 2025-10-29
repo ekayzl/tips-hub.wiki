@@ -1,17 +1,6 @@
 # 📚 Bem-Vindo(a) à Base de Conhecimento Tips Tech! 🚀
-
-Olá, futuro colega!
-
-Este **Tips-Hub** é o seu guia prático e intuitivo para os primeiros meses na Tips Tecnologia. Ele foi feito de estagiário para estagiário, focando no **passo a passo** de como as coisas realmente funcionam no dia a dia.
-
-**Chega de teoria!** Aqui, o foco é na prática:
-* Configuração da sua máquina;
-* Criação de Máquinas Virtuais (VMs);
-* Solução de problemas (Troubleshooting);
-* Comandos essenciais de Linux e Windows.
-
+...
 ---
-
 ## 🧭 Início Rápido: A Jornada do Estagiário
 
 Clique nos links abaixo ou use o menu lateral para iniciar sua jornada:
@@ -19,7 +8,10 @@ Clique nos links abaixo ou use o menu lateral para iniciar sua jornada:
 ### 🚀 Módulo 1: O Batismo de Fogo (Onboarding)
 > O que instalar, quais acessos ter e como deixar sua estação de trabalho pronta no primeiro dia.
 * [[1.1 - O Primeiro Dia (Checklist)]]
-* [[1.2 - Configuração da Estação (Formatação)]]
+* [[1.2 - Configuração da Estação (Formatação e Usuários)]]  <-- NOME COMPLETO DA PÁGINA
+* [[1.3 - Ativação (Windows/Office)]]
+* [[1.4 - Instalação de Ferramentas Essenciais]]
+* [[1.5 - Credenciais e Acessos (ANOTE!)]]
 
 ### 💻 Módulo 2: Máquinas Virtuais (VMs) na Prática
 > Aprenda a criar VMs do zero e a entender a infraestrutura de Cloud que usamos.
