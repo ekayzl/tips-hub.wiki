@@ -19,7 +19,7 @@ Clique nos links abaixo ou use o menu lateral para iniciar sua jornada:
 ### 🚀 Módulo 1: O Batismo de Fogo (Onboarding)
 > O que instalar, quais acessos ter e como deixar sua estação de trabalho pronta no primeiro dia.
 * [[1.1 - O Primeiro Dia (Checklist)]]
-* [[1.2 - Configurando Ferramentas Essenciais]]
+* [[1.2 - Configuração da Estação (Formatação)]]
 
 ### 💻 Módulo 2: Máquinas Virtuais (VMs) na Prática
 > Aprenda a criar VMs do zero e a entender a infraestrutura de Cloud que usamos.
