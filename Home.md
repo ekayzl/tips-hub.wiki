@@ -15,7 +15,7 @@ Clique nos links abaixo ou use o menu lateral para iniciar sua jornada:
 
 ### 💻 Módulo 2: Máquinas Virtuais (VMs) na Prática
 > Aprenda a criar VMs do zero e a entender a infraestrutura de Cloud que usamos.
-* [[2.2 - Criando VM do Zero (Passo a Passo)]]
+* [[2.2 - VM por Matriz (Setup Rápido)]]
 * [[2.4 - Acessando a VM (X2Go, RDP e SSH)]]
 
 ### 🚨 Módulo 4: Solução de Problemas (Troubleshooting)
