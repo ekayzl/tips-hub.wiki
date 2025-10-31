@@ -13,7 +13,7 @@
 * [[2.1 - O que é VM? (Conceito Simples)]]
 * [[2.2 - VM por Matriz (Setup Rápido)]]
 * [[2.3 - Criando VM por Base/Template]]
-* [[2.4 - Acessando a VM (X2Go vs RDP/SSH)]]
+* [[2.4 - Configuração Pós-Instalação (Windows Server)]]
 
 ---
 ## 🛠️ Módulo 4: Solução de Problemas
